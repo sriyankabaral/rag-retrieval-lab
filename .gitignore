@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+chroma_course_notes_*/
+.ipynb_checkpoints/
+.env

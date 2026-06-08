@@ -1,0 +1,29 @@
+# source: MachineLearning-Lecture01.pdf | lecture: 1 | page: 0
+Lecture 01 course overview. This class covers supervised learning, unsupervised learning, regression, classification, clustering, model selection, and practical machine learning advice.
+
+# source: MachineLearning-Lecture01.pdf | lecture: 1 | page: 4
+In this class, homework may be done in MATLAB or Octave. MATLAB is useful because matrix operations are easy. Octave is a free alternative to MATLAB and is enough for this course.
+
+# source: MachineLearning-Lecture01.pdf | lecture: 1 | page: 5
+MATLAB lets you write code using matrices and vectors. It is helpful for numerical routines and plotting data. Octave has fewer features but works well for class assignments.
+
+# source: MachineLearning-Lecture02.pdf | lecture: 2 | page: 1
+Lecture 02 introduces linear regression. Regression predicts continuous values, such as house prices, temperature, or energy demand. The cost function measures prediction error.
+
+# source: MachineLearning-Lecture02.pdf | lecture: 2 | page: 8
+Gradient descent is an optimization algorithm. It updates parameters step by step to reduce the cost function. The learning rate controls how large each update is.
+
+# source: MachineLearning-Lecture03.pdf | lecture: 3 | page: 0
+Lecture 03 discusses logistic regression. Logistic regression is used for classification problems, not continuous prediction. It estimates the probability of a class label.
+
+# source: MachineLearning-Lecture03.pdf | lecture: 3 | page: 4
+In the third lecture, regression is compared with classification. Linear regression predicts numbers, while logistic regression predicts classes. The sigmoid function maps values into probabilities.
+
+# source: MachineLearning-Lecture03.pdf | lecture: 3 | page: 14
+Regularization helps reduce overfitting. It penalizes large parameter values and can improve generalization to new data.
+
+# source: MushroomNotes.txt | lecture: 99 | page: 1
+A mushroom with a large fruiting body is Amanita phalloides. Some varieties are all-white.
+
+# source: MushroomNotes.txt | lecture: 99 | page: 2
+Amanita phalloides, also called Death Cap, is one of the most poisonous known mushrooms.
